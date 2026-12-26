@@ -1,0 +1,28 @@
+{
+  "features": [
+    "age",
+    "hair_fall",
+    "body_pains",
+    "fatigue",
+    "goitre",
+    "pallor",
+    "oedema",
+    "acanthosis",
+    "neck_surgery_history",
+    "radiation_exposure",
+    "sex",
+    "weight_change"
+  ],
+  "excluded": [
+    "patient_id",
+    "TSH",
+    "T3",
+    "TT4",
+    "on_medication"
+  ],
+  "classes": [
+    "Hyperthyroid",
+    "Hypothyroid",
+    "Normal"
+  ]
+}
