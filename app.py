@@ -9,7 +9,7 @@ st.set_page_config(
 )
 
 # Load trained model
-model = joblib.load("/content/thyroid_symptom_model.joblib")
+model = joblib.load("thyroid_symptom_model.joblib")
 
 # Translations
 T = {
